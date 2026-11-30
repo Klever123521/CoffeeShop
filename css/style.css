@@ -1,0 +1,17 @@
+.container{
+	width: 100%;
+	max-width: 1200px;
+	margin: 61px 238px;
+	padding: 0 20px;
+}
+.logo{
+	font-size: 32px;
+	font-weight: 700;
+	font-family: Playfair Display;
+}
+.header{
+	margin: 685px 238px;
+	width: 100%;
+	max-width: 1200px;
+	border: 1px;
+}
