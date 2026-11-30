@@ -1,17 +1,37 @@
-.container{
+.container {
 	width: 100%;
-	max-width: 1200px;
+	max-width: 1300px;
+	display: flex;
 	margin: 61px 238px;
-	padding: 0 20px;
+	justify-content: space-between;
+	align-items: center;
 }
-.logo{
+
+.logo {
 	font-size: 32px;
-	font-weight: 700;
-	font-family: Playfair Display;
+	font-weight: bold;
+	color: white;
+	font-family: Playfair Display, serif;
 }
-.header{
-	margin: 685px 238px;
-	width: 100%;
-	max-width: 1200px;
-	border: 1px;
+
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+body {
+	margin: 0;
+	background-color: black;
+}
+
+nav {
+	display: flex;
+	gap: 40px;
+	font-size: 18px;
+	color: white;
+	font-weight: medium;
+	font-family: Poppins, serif;
+	margin-left: auto;
+	margin-right: 20px;
 }
