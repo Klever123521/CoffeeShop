@@ -1,10 +1,16 @@
 .container {
-	width: 100%;
-	max-width: 1300px;
 	display: flex;
-	margin: 61px 238px;
-	justify-content: space-between;
-	align-items: center;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px;
+	flex-direction: column;
+}
+
+.hero{
+	background-image: url(../img/coffee_background.png);
+	background-size: cover;
+	background-position: center;
+	height: 100vh;
 }
 
 .logo {
@@ -17,12 +23,13 @@
 header {
 	display: flex;
 	justify-content: space-between;
+	padding-top: 40px;
 	align-items: center;
 }
 
 body {
 	margin: 0;
-	background-color: black;
+	background-color: #F1F0EE;
 }
 
 nav {
@@ -30,8 +37,7 @@ nav {
 	gap: 40px;
 	font-size: 18px;
 	color: white;
-	font-weight: medium;
+	font-weight: 500;
 	font-family: Poppins, serif;
-	margin-left: auto;
-	margin-right: 20px;
+
 }
