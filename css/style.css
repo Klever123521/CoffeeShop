@@ -4,6 +4,8 @@
 	margin: 0 auto;
 	padding: 0 20px;
 	flex-direction: column;
+	height: 100%;
+	justify-content: flex-start;
 }
 
 .hero{
@@ -40,4 +42,30 @@ nav {
 	font-weight: 500;
 	font-family: Poppins, serif;
 
+}
+
+.hero-text{
+	display: flex;
+	flex-direction: column;
+	max-width: 557px;
+	margin-top: auto;
+	margin-bottom: auto;
+	gap: 0px;
+}
+
+.hero-text h1{
+	color: #FFFFFF;
+	font-weight: 700;
+	margin: 0;
+	font-size: 72px;
+    font-family: Playfair Display, serif;
+}
+
+.hero-text p{
+	color: #FFFFFF;
+	font-weight: 500;
+	font-size: 20px;
+	margin: 0;
+    font-family: outfit, serif;
+	letter-spacing: 20%;
 }
