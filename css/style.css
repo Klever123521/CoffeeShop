@@ -1,32 +1,37 @@
 .container {
 	display: flex;
-	max-width: 1200px;
+	max-width: 1444px;
 	margin: 0 auto;
 	padding: 0 20px;
 	flex-direction: column;
 	height: 100%;
+	margin: 0 auto;
+	padding: 0 20px;
 	justify-content: flex-start;
 }
 
-.hero{
+.hero {
 	background-image: url(../img/coffee_background.png);
-	background-size: cover;
-	background-position: center;
+	background-size: cover;  
+	background-position: right center; 
+	background-repeat: no-repeat; 
 	height: 100vh;
+	max-height: 1000px;
 }
 
 .logo {
 	font-size: 32px;
-	font-weight: bold;
+	font-weight: 700;
 	color: white;
 	font-family: Playfair Display, serif;
+	margin-right: 359px
+
 }
 
 header {
 	display: flex;
-	justify-content: space-between;
-	padding-top: 40px;
 	align-items: center;
+	margin-top: 55px;
 }
 
 body {
@@ -39,33 +44,55 @@ nav {
 	gap: 40px;
 	font-size: 18px;
 	color: white;
-	font-weight: 500;
+	font-weight: 400;
 	font-family: Poppins, serif;
 
 }
 
-.hero-text{
+.header-right {
+	display: flex;
+	align-items: center;
+	gap: 385px;
+	width: 100%;
+	justify-content: space-between;
+
+}
+
+.hero-text {
 	display: flex;
 	flex-direction: column;
 	max-width: 557px;
 	margin-top: auto;
 	margin-bottom: auto;
-	gap: 0px;
 }
 
-.hero-text h1{
+.hero-text h1 {
 	color: #FFFFFF;
 	font-weight: 700;
 	margin: 0;
 	font-size: 72px;
-    font-family: Playfair Display, serif;
+	font-family: Playfair Display, serif;
+	line-height: 82px;
+	padding-bottom: 56px;
 }
 
-.hero-text p{
+.welcome-subtitle {
 	color: #FFFFFF;
 	font-weight: 500;
 	font-size: 20px;
 	margin: 0;
-    font-family: outfit, serif;
+	font-family: outfit, serif;
 	letter-spacing: 20%;
+	padding-bottom: 40px;
+}
+
+.hero-description {
+	color: #FFFFFF;
+	max-width: 480px;
+	font-weight: 400;
+	font-size: 18px;
+	margin: 0;
+	font-family: outfit, serif;
+	line-height: 26px;
+	padding-bottom: 56px;
 }
