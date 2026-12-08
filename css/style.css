@@ -15,7 +15,7 @@
 	background-size: cover;  
 	background-position: right center; 
 	background-repeat: no-repeat; 
-	height: 100vh;
+	height: 1000px;
 	max-height: 1000px;
 }
 
@@ -24,8 +24,8 @@
 	font-weight: 700;
 	color: white;
 	font-family: Playfair Display, serif;
-	margin-right: 359px
-
+	margin-right: 359px;
+	line-height: 1;
 }
 
 header {
@@ -43,9 +43,11 @@ nav {
 	display: flex;
 	gap: 40px;
 	font-size: 18px;
+	line-height: 1;
 	color: white;
 	font-weight: 400;
 	font-family: Poppins, serif;
+	
 
 }
 
@@ -62,37 +64,47 @@ nav {
 	display: flex;
 	flex-direction: column;
 	max-width: 557px;
-	margin-top: auto;
+	margin-top: 172px;
 	margin-bottom: auto;
 }
 
 .hero-text h1 {
 	color: #FFFFFF;
-	font-weight: 700;
+	font-weight: 650;
 	margin: 0;
+	margin-top: -25px;
 	font-size: 72px;
 	font-family: Playfair Display, serif;
 	line-height: 82px;
-	padding-bottom: 56px;
+	margin-bottom: 56px;
 }
 
 .welcome-subtitle {
 	color: #FFFFFF;
-	font-weight: 500;
+	font-weight: 400;
 	font-size: 20px;
 	margin: 0;
 	font-family: outfit, serif;
 	letter-spacing: 20%;
-	padding-bottom: 40px;
+	margin-bottom: 40px;
 }
 
 .hero-description {
 	color: #FFFFFF;
-	max-width: 480px;
-	font-weight: 400;
+	max-width: 431px;
+	font-weight: 300;
 	font-size: 18px;
 	margin: 0;
 	font-family: outfit, serif;
 	line-height: 26px;
-	padding-bottom: 56px;
+	margin-bottom: 49px;
+	margin-top: -18.5px;
+}
+
+.btn{
+	padding: 16px 40.5px;
+	border-radius: 100px;
+	background-color: #FFFFFF;
+	align-self: flex-start;
+	text-decoration: none; font-family: Outfit, sans-serif; font-weight: 530; color: #30261C; font-size: 18px;
 }
