@@ -41,7 +41,7 @@ body {
 
 nav {
 	display: flex;
-	gap: 40px;
+	gap: 42px;
 	font-size: 18px;
 	line-height: 1;
 	color: white;
@@ -107,4 +107,19 @@ nav {
 	background-color: #FFFFFF;
 	align-self: flex-start;
 	text-decoration: none; font-family: Outfit, sans-serif; font-weight: 530; color: #30261C; font-size: 18px;
+}
+
+.features{
+	background-color: #E2D9C8;
+}
+
+
+.features-icons{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 48px 538px;
+	gap: 149px;
+
+
 }
