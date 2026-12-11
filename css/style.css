@@ -143,14 +143,40 @@ nav {
 	display: flex;
 	max-width: 1476px;
 	gap: 4px;
+	padding: 0 233px;
 }
 
 .product-card{
-	background-color: #E2D9C8;
+	background-color: rgba(226, 217, 200, 0.2);
+	border: 1.5px solid #E2D9C8;
+	width: 366px;
+	height: 500px;
+	margin: 0;
 
 }
 
 .product-card img{
+	width: 334px;
+	height: 364px;
+    border-radius: 27px;
+	padding: 16px;
+}
+
+.product-card h3{
+    font-family: Outfit, serif;
 	max-width: 334px;
-	max-height: 364px;
+	font-size: 38px;
+	font-weight: 600;
+	margin: 0;
+	justify-self: center;
+}
+
+.product-card p{
+	font-family: Outfit, serif;
+	font-size: 20px;
+	max-width: 334px;
+	font-weight: 400;
+	margin: 0;
+	justify-self: center;
+
 }
