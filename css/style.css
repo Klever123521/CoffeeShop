@@ -152,14 +152,16 @@ nav {
 	width: 366px;
 	height: 500px;
 	margin: 0;
+	border-radius: 18px;
+
+
 
 }
 
 .product-card img{
 	width: 334px;
 	height: 364px;
-    border-radius: 27px;
-	padding: 16px;
+    border-radius: 12px;
 }
 
 .product-card h3{
