@@ -3,6 +3,7 @@
 
 <head>
 	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Coffee shop</title>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,27 +16,35 @@
 		href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
 		rel="stylesheet">
 	<link rel="stylesheet" href="css/style.css">
-
 </head>
 
 <body>
+
 	<section class="hero">
 		<div class="container">
-			<header>
+			<header class="header">
+				<span class="logo">coffea</span>
 
-				<div class="logo">
-					<span>coffea</span>
-				</div>
 				<div class="header-right">
 					<nav class="nav-menu">
-						<a>HOME</a>
-						<a>COFFEE</a>
-						<a>BAKERY</a>
-						<a>SHOP</a>
-						<a>ABOUT</a>
-						<a>LOGIN</a>
+						<span>HOME</span>
+						<span>COFFEE</span>
+						<span>BAKERY</span>
+						<span>SHOP</span>
+						<span>ABOUT</span>
+						<span>LOGIN</span>
 					</nav>
-					<img src="img/Search.svg">
+
+					<div class="header-actions">
+						<span class="search-btn" aria-hidden="true">
+							<img src="img/Search.svg" alt="" width="61" height="61">
+						</span>
+						<span class="burger" aria-hidden="true">
+							<span></span>
+							<span></span>
+							<span></span>
+						</span>
+					</div>
 				</div>
 			</header>
 
@@ -44,58 +53,432 @@
 				<h1>We serve the richest coffee in the city!</h1>
 				<p class="hero-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
 					tempor</p>
-				<a href="#" class="btn">Order Now</a>
+				<span class="btn">Order Now</span>
 			</div>
 		</div>
 	</section>
 
 	<section class="features">
 		<div class="features-icons">
-			<img src="img/Icon1.svg">
-			<img src="img/Icon2.svg">
-			<img src="img/Icon3.svg">
-			<img src="img/Icon4.svg">
+			<img src="img/Icon1.svg" alt="Hot Coffee" width="98" height="125">
+			<img src="img/Icon2.svg" alt="Cold Coffee" width="98" height="125">
+			<img src="img/Icon3.svg" alt="Cup Coffee" width="98" height="125">
+			<img src="img/Icon4.svg" alt="Dessert" width="98" height="125">
 		</div>
 	</section>
 
 	<section class="products">
-		<h2>our special coffee</h2>
-		<div class="product-grid">
-			<div class="product-card"> 
-				<img src="img/coffee1.jpg">
-				<h3>Lungo coffee</h3>
-				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+		<div class="products__group">
+			<h2 class="section-title">our special coffee</h2>
+
+			<div class="products-row">
+				<span class="products-arrow products-arrow--prev" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+						<path d="M20 12H4M10.5 5.5L4 12l6.5 6.5" stroke="currentColor" stroke-width="1.6"
+							stroke-linecap="round" stroke-linejoin="round" />
+					</svg>
+				</span>
+
+				<div class="product-grid">
+					<article class="product-card">
+						<div class="product-card__media">
+							<img src="img/coffee1.jpg" alt="Lungo coffee" width="334" height="364">
+							<span class="product-card__fav" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+									<path
+										d="M12 20.5S4.5 15.9 4.5 10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.5 3c0 5.5-7.5 10.1-7.5 10.1Z"
+										stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+								</svg>
+							</span>
+						</div>
+						<div class="product-card__body">
+							<h3>Lungo coffee</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+							<div class="product-card__footer">
+								<span class="product-card__price">Rs. 200</span>
+								<span class="product-card__btn">Order Now</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="product-card">
+						<div class="product-card__media">
+							<img src="img/coffee2.jpg" alt="Lungo coffee" width="334" height="364">
+							<span class="product-card__fav" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+									<path
+										d="M12 20.5S4.5 15.9 4.5 10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.5 3c0 5.5-7.5 10.1-7.5 10.1Z"
+										stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+								</svg>
+							</span>
+						</div>
+						<div class="product-card__body">
+							<h3>Lungo coffee</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+							<div class="product-card__footer">
+								<span class="product-card__price">Rs. 200</span>
+								<span class="product-card__btn">Order Now</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="product-card">
+						<div class="product-card__media">
+							<img src="img/coffee3.jpg" alt="Lungo coffee" width="334" height="364">
+							<span class="product-card__fav" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+									<path
+										d="M12 20.5S4.5 15.9 4.5 10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.5 3c0 5.5-7.5 10.1-7.5 10.1Z"
+										stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+								</svg>
+							</span>
+						</div>
+						<div class="product-card__body">
+							<h3>Lungo coffee</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+							<div class="product-card__footer">
+								<span class="product-card__price">Rs. 200</span>
+								<span class="product-card__btn">Order Now</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="product-card">
+						<div class="product-card__media">
+							<img src="img/coffee4.jpg" alt="Lungo coffee" width="334" height="364">
+							<span class="product-card__fav" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+									<path
+										d="M12 20.5S4.5 15.9 4.5 10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.5 3c0 5.5-7.5 10.1-7.5 10.1Z"
+										stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+								</svg>
+							</span>
+						</div>
+						<div class="product-card__body">
+							<h3>Lungo coffee</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+							<div class="product-card__footer">
+								<span class="product-card__price">Rs. 200</span>
+								<span class="product-card__btn">Order Now</span>
+							</div>
+						</div>
+					</article>
+				</div>
+
+				<span class="products-arrow products-arrow--next" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+						<path d="M4 12h16M13.5 5.5L20 12l-6.5 6.5" stroke="currentColor" stroke-width="1.6"
+							stroke-linecap="round" stroke-linejoin="round" />
+					</svg>
+				</span>
 			</div>
-
-			<div class="product-card"> 
-				<img src="img/coffee2.jpg">
-				<h3>Lungo coffee</h3>
-				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
-			</div>
-
-			<div class="product-card"> 
-				<img src="img/coffee3.jpg">
-				<h3>Lungo coffee</h3>
-				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
-			</div>
-
-			<div class="product-card"> 
-				<img src="img/coffee4.jpg">
-				<h3>Lungo coffee</h3>
-				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
-			</div>
-
-
-
 		</div>
 
+		<div class="products__group">
+			<h2 class="section-title">our special dessert</h2>
 
+			<div class="products-row">
+				<span class="products-arrow products-arrow--prev" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+						<path d="M20 12H4M10.5 5.5L4 12l6.5 6.5" stroke="currentColor" stroke-width="1.6"
+							stroke-linecap="round" stroke-linejoin="round" />
+					</svg>
+				</span>
 
+				<div class="product-grid">
+					<!-- МЕСТО ПОД КАРТИНКУ: вставьте внутрь .product-card__media
+						<img src="img/coffee5.jpg" alt="Lungo coffee" width="334" height="364">
+						Пока img нет — показывается блок-заглушка -->
+					<article class="product-card">
+						<div class="product-card__media">
+							<span class="product-card__fav" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+									<path
+										d="M12 20.5S4.5 15.9 4.5 10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.5 3c0 5.5-7.5 10.1-7.5 10.1Z"
+										stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+								</svg>
+							</span>
+						</div>
+						<div class="product-card__body">
+							<h3>Lungo coffee</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+							<div class="product-card__footer">
+								<span class="product-card__price">Rs. 200</span>
+								<span class="product-card__btn">Order Now</span>
+							</div>
+						</div>
+					</article>
 
+					<!-- МЕСТО ПОД КАРТИНКУ: <img src="img/coffee6.jpg" alt="Lungo coffee" width="334" height="364"> -->
+					<article class="product-card">
+						<div class="product-card__media">
+							<span class="product-card__fav" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+									<path
+										d="M12 20.5S4.5 15.9 4.5 10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.5 3c0 5.5-7.5 10.1-7.5 10.1Z"
+										stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+								</svg>
+							</span>
+						</div>
+						<div class="product-card__body">
+							<h3>Lungo coffee</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+							<div class="product-card__footer">
+								<span class="product-card__price">Rs. 200</span>
+								<span class="product-card__btn">Order Now</span>
+							</div>
+						</div>
+					</article>
 
+					<!-- МЕСТО ПОД КАРТИНКУ: <img src="img/coffee7.jpg" alt="Lungo coffee" width="334" height="364"> -->
+					<article class="product-card">
+						<div class="product-card__media">
+							<span class="product-card__fav" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+									<path
+										d="M12 20.5S4.5 15.9 4.5 10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.5 3c0 5.5-7.5 10.1-7.5 10.1Z"
+										stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+								</svg>
+							</span>
+						</div>
+						<div class="product-card__body">
+							<h3>Lungo coffee</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+							<div class="product-card__footer">
+								<span class="product-card__price">Rs. 200</span>
+								<span class="product-card__btn">Order Now</span>
+							</div>
+						</div>
+					</article>
+
+					<!-- МЕСТО ПОД КАРТИНКУ: <img src="img/coffee8.jpg" alt="Lungo coffee" width="334" height="364"> -->
+					<article class="product-card">
+						<div class="product-card__media">
+							<span class="product-card__fav" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+									<path
+										d="M12 20.5S4.5 15.9 4.5 10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.5 3c0 5.5-7.5 10.1-7.5 10.1Z"
+										stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+								</svg>
+							</span>
+						</div>
+						<div class="product-card__body">
+							<h3>Lungo coffee</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+							<div class="product-card__footer">
+								<span class="product-card__price">Rs. 200</span>
+								<span class="product-card__btn">Order Now</span>
+							</div>
+						</div>
+					</article>
+				</div>
+
+				<span class="products-arrow products-arrow--next" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+						<path d="M4 12h16M13.5 5.5L20 12l-6.5 6.5" stroke="currentColor" stroke-width="1.6"
+							stroke-linecap="round" stroke-linejoin="round" />
+					</svg>
+				</span>
+			</div>
+		</div>
 	</section>
 
+	<section class="promo">
+		<!-- МЕСТО ПОД КАРТИНКУ (слева): положите файл img/banner-left.png (фон задан в CSS .promo__decor--left) -->
+		<div class="promo__decor promo__decor--left" aria-hidden="true"></div>
 
+		<div class="promo__content">
+			<h2>Check Out Our Best Coffee Beans</h2>
+			<span class="promo__btn">Explore Out Products <span aria-hidden="true">»</span></span>
+		</div>
+
+		<!-- МЕСТО ПОД КАРТИНКУ (справа): положите файл img/banner-right.png (фон задан в CSS .promo__decor--right) -->
+		<div class="promo__decor promo__decor--right" aria-hidden="true"></div>
+	</section>
+
+	<section class="testimonials">
+		<div class="container">
+			<h2 class="testimonials__title">Come and Join</h2>
+			<p class="testimonials__subtitle">OUR HAPPY CUSTOMERS</p>
+
+			<div class="testimonials__list">
+				<article class="testimonial">
+					<div class="testimonial__head">
+						<div class="testimonial__avatar">
+							<!-- МЕСТО ПОД ФОТО: <img src="img/avatar1.jpg" alt="James Smith"> -->
+						</div>
+						<div class="testimonial__who">
+							<h3>James Smith</h3>
+							<p>Entrepreneur</p>
+						</div>
+						<div class="testimonial__stars" role="img" aria-label="Оценка 4 из 5">
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+						</div>
+					</div>
+					<p class="testimonial__text">Lorem ipsum dolor sit amet, consectetur adipisicing .Lorem ipsum dolor
+						sit amet, consectetur adipisicing dolor sit amet, consectetur adipisicing elit.Lorem ipsum amet,
+						consectetur adipisicing elit.Lorem ipsum dolor sit adipiscing elit,Lorem ipsum dolor sit dolor
+						sit amet, consectetur adipisicing elit,</p>
+				</article>
+
+				<article class="testimonial testimonial--active">
+					<div class="testimonial__head">
+						<div class="testimonial__avatar">
+							<!-- МЕСТО ПОД ФОТО: <img src="img/avatar2.jpg" alt="James Smith"> -->
+						</div>
+						<div class="testimonial__who">
+							<h3>James Smith</h3>
+							<p>Entrepreneur</p>
+						</div>
+						<div class="testimonial__stars" role="img" aria-label="Оценка 5 из 5">
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+						</div>
+					</div>
+					<p class="testimonial__text">Lorem ipsum dolor sit amet, consectetur adipisicing .Lorem ipsum dolor
+						sit amet, consectetur adipisicing dolor sit amet, consectetur adipisicing elit.Lorem ipsum amet,
+						consectetur adipisicing elit.Lorem ipsum dolor sit adipiscing elit,Lorem ipsum dolor sit dolor
+						sit amet, consectetur adipisicing elit,</p>
+				</article>
+
+				<article class="testimonial">
+					<div class="testimonial__head">
+						<div class="testimonial__avatar">
+							<!-- МЕСТО ПОД ФОТО: <img src="img/avatar3.jpg" alt="James Smith"> -->
+						</div>
+						<div class="testimonial__who">
+							<h3>James Smith</h3>
+							<p>Entrepreneur</p>
+						</div>
+						<div class="testimonial__stars" role="img" aria-label="Оценка 3 из 5">
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg class="is-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z"/></svg>
+						</div>
+					</div>
+					<p class="testimonial__text">Lorem ipsum dolor sit amet, consectetur adipisicing .Lorem ipsum dolor
+						sit amet, consectetur adipisicing dolor sit amet, consectetur adipisicing elit.Lorem ipsum amet,
+						consectetur adipisicing elit.Lorem ipsum dolor sit adipiscing elit,Lorem ipsum dolor sit dolor
+						sit amet, consectetur adipisicing elit,</p>
+				</article>
+			</div>
+
+			<div class="testimonials__dots" aria-hidden="true">
+				<span class="is-active"></span>
+				<span></span>
+				<span></span>
+			</div>
+		</div>
+	</section>
+
+	<section class="newsletter">
+		<!-- МЕСТО ПОД КАРТИНКУ (слева): положите файл img/newsletter-left.png (фон задан в CSS .newsletter__decor--left) -->
+		<div class="newsletter__decor newsletter__decor--left" aria-hidden="true"></div>
+
+		<div class="newsletter__content">
+			<h2>Join in and ger 15% off!</h2>
+			<p class="newsletter__text">Subscribe to our newsletter in get 15% off discount code.</p>
+
+			<div class="newsletter__form">
+				<div class="newsletter__field">
+					<svg class="newsletter__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+						<rect x="2.5" y="5" width="19" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+						<path d="M3.5 7l8.5 6 8.5-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+							stroke-linejoin="round" />
+					</svg>
+					<span class="newsletter__placeholder">Email address</span>
+				</div>
+				<span class="newsletter__submit">Subscribe</span>
+			</div>
+		</div>
+
+		<!-- МЕСТО ПОД КАРТИНКУ (справа): положите файл img/newsletter-right.png (фон задан в CSS .newsletter__decor--right) -->
+		<div class="newsletter__decor newsletter__decor--right" aria-hidden="true"></div>
+	</section>
+
+	<footer class="footer">
+		<div class="container">
+			<div class="footer__grid">
+				<span class="footer__logo">Coffee</span>
+
+				<div class="footer__col">
+					<h3>PRIVACY</h3>
+					<ul>
+						<li><span>Terms of use</span></li>
+						<li><span>Privacy policy</span></li>
+						<li><span>Cookies</span></li>
+					</ul>
+				</div>
+
+				<div class="footer__col">
+					<h3>SERVICES</h3>
+					<ul>
+						<li><span>Shop</span></li>
+						<li><span>Order ahead</span></li>
+						<li><span>Menu</span></li>
+					</ul>
+				</div>
+
+				<div class="footer__col">
+					<h3>ABOUT US</h3>
+					<ul>
+						<li><span>Find a location</span></li>
+						<li><span>About us</span></li>
+						<li><span>Out story</span></li>
+					</ul>
+				</div>
+
+				<div class="footer__col">
+					<h3>INFOTNATION</h3>
+					<ul>
+						<li><span>Plons &amp; pricing</span></li>
+						<li><span>Sell your products</span></li>
+						<li><span>Jobs</span></li>
+					</ul>
+				</div>
+
+				<div class="footer__col footer__col--social">
+					<h3>SOCIAL MEDIA</h3>
+					<div class="footer__social">
+						<span aria-hidden="true">
+							<svg viewBox="0 0 24 24" aria-hidden="true">
+								<path fill="currentColor"
+									d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z" />
+							</svg>
+						</span>
+						<span aria-hidden="true">
+							<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+								<rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="currentColor" stroke-width="2" />
+								<circle cx="12" cy="12" r="4.3" stroke="currentColor" stroke-width="2" />
+								<circle cx="17.4" cy="6.6" r="1.3" fill="currentColor" />
+							</svg>
+						</span>
+						<span aria-hidden="true">
+							<svg viewBox="0 0 24 24" aria-hidden="true">
+								<path fill="currentColor"
+									d="M13.6 21.5v-8h2.7l.4-3.2h-3.1V8.2c0-.9.3-1.6 1.6-1.6h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.5v3.2h2.7v8h3.4Z" />
+							</svg>
+						</span>
+						<span aria-hidden="true">
+							<svg viewBox="0 0 24 24" aria-hidden="true">
+								<path fill="currentColor"
+									d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.7h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.4c0-1.3-.02-2.97-1.81-2.97-1.81 0-2.09 1.42-2.09 2.88V21H9V9Z" />
+							</svg>
+						</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
 </body>
 
 </html>
