@@ -1,6 +1,4 @@
-/* =========================================================
-   База
-   ========================================================= */
+
 *,
 *::before,
 *::after {
@@ -40,9 +38,7 @@ img {
 	padding: 0 20px;
 }
 
-/* =========================================================
-   Hero
-   ========================================================= */
+
 .hero {
 	display: flex;
 	flex-direction: column;
@@ -182,7 +178,7 @@ img {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	height: 56px;
+	height: 54px;
 	padding: 0 40px;
 	border-radius: 100px;
 	background-color: #FFFFFF;
@@ -192,9 +188,7 @@ img {
 	color: #30261C;
 }
 
-/* =========================================================
-   Features
-   ========================================================= */
+
 .features {
 	background-color: #E2D9C8;
 }
@@ -211,13 +205,11 @@ img {
 .features-icons img {
 	display: block;
 	flex-shrink: 0;
-	width: 98px;
+	width: 108.28px;
 	height: 125px;
 }
 
-/* =========================================================
-   Products
-   ========================================================= */
+
 .products {
 	padding-bottom: 64px;
 }
@@ -272,24 +264,6 @@ img {
 	object-fit: cover;
 }
 
-/* Заглушка, пока в .product-card__media нет картинки */
-.product-card__media:not(:has(img)) {
-	border: 1.5px dashed #C9BFAE;
-	background-color: #E6DFD3;
-}
-
-.product-card__media:not(:has(img))::after {
-	content: "Фото";
-	position: absolute;
-	inset: 0;
-	display: grid;
-	place-items: center;
-	font-size: 15px;
-	font-weight: 500;
-	letter-spacing: 0.14em;
-	text-transform: uppercase;
-	color: #A39684;
-}
 
 .product-card__fav {
 	position: absolute;
@@ -397,9 +371,7 @@ img {
 	right: max(12px, calc(50% - 880px));
 }
 
-/* =========================================================
-   Promo banner
-   ========================================================= */
+
 .promo {
 	position: relative;
 	display: flex;
@@ -472,9 +444,7 @@ img {
 	line-height: 0;
 }
 
-/* =========================================================
-   Testimonials
-   ========================================================= */
+
 .testimonials {
 	padding: 68px 0 65px;
 }
@@ -609,9 +579,7 @@ img {
 	background-color: #30261C;
 }
 
-/* =========================================================
-   Newsletter
-   ========================================================= */
+
 .newsletter {
 	position: relative;
 	padding: 87px 20px 86px;
@@ -630,16 +598,16 @@ img {
 	pointer-events: none;
 }
 
-/* МЕСТО ПОД КАРТИНКИ: положите файлы img/newsletter-left.png и img/newsletter-right.png */
+
 .newsletter__decor--left {
 	left: 0;
-	width: clamp(110px, 10.9vw, 209px);
+	width: clamp(110px, 209px);
 	background-image: url(../img/newsletter-left.png);
 }
 
 .newsletter__decor--right {
 	right: 0;
-	width: clamp(105px, 10.4vw, 200px);
+	width: clamp(105px, 200px);
 	background-image: url(../img/newsletter-right.png);
 }
 
@@ -651,8 +619,8 @@ img {
 }
 
 .newsletter h2 {
-	font-family: Outfit, sans-serif;
-	font-size: clamp(26px, 1.9vw, 36px);
+	font-family: Poppins, sans-serif;
+	font-size: 32px;
 	font-weight: 600;
 	line-height: 1.25;
 	color: #30261C;
@@ -660,9 +628,9 @@ img {
 
 .newsletter__text {
 	margin-top: 8px;
-	font-family: Outfit, sans-serif;
-	font-size: 19px;
-	font-weight: 400;
+	font-family: Poppins, sans-serif;
+	font-size: 16px;
+	font-weight: 500;
 	line-height: 1.4;
 	color: #30261C;
 }
@@ -697,7 +665,7 @@ img {
 	min-width: 0;
 	font-family: Outfit, sans-serif;
 	font-size: 16px;
-	font-weight: 400;
+	font-weight: 600;
 	line-height: 1.25;
 	color: #30261C;
 	text-align: left;
@@ -713,16 +681,14 @@ img {
 	padding: 0 34px;
 	border-radius: 100px;
 	background-color: #30261C;
-	font-family: Outfit, sans-serif;
+	font-family: Playfair Display, sans-serif;
 	font-size: 16px;
 	font-weight: 500;
 	line-height: 1;
 	color: #FFFFFF;
 }
 
-/* =========================================================
-   Footer
-   ========================================================= */
+
 .footer {
 	padding: 87px 0 101px;
 	background-color: #30261C;
@@ -732,11 +698,12 @@ img {
 .footer__grid {
 	display: grid;
 	grid-template-columns: 221fr 240fr 228fr 248fr 333fr 174fr;
+	font-weight: Playfair Display, serif;
 }
 
 .footer__logo {
 	justify-self: start;
-	font-family: "Playfair Display", serif;
+	font-family: Playfair Display, serif;
 	font-size: 36px;
 	font-weight: 700;
 	line-height: 1;
@@ -750,7 +717,7 @@ img {
 
 .footer__col h3 {
 	margin-bottom: 29px;
-	font-family: "Playfair Display", serif;
+	font-family: Playfair Display, serif;
 	font-size: 23px;
 	font-weight: 700;
 	line-height: 1.2;
@@ -771,7 +738,7 @@ img {
 
 .footer__col ul span {
 	display: inline-block;
-	font-family: Outfit, sans-serif;
+	font-family: Playfair Display, sans-serif;
 	font-size: 18px;
 	font-weight: 400;
 	line-height: 1;
@@ -798,11 +765,8 @@ img {
 	height: 22px;
 }
 
-/* =========================================================
-   Адаптив
-   ========================================================= */
 
-/* --- Ноутбуки --- */
+
 @media (max-width: 1440px) {
 	.logo {
 		margin-right: 160px;
@@ -835,10 +799,8 @@ img {
 	}
 }
 
-/* --- Небольшие ноутбуки --- */
 @media (max-width: 1279px) {
 
-	/* Products: 2 колонки, стрелки скрываем */
 	.products-arrow {
 		display: none;
 	}
@@ -859,7 +821,6 @@ img {
 		padding-bottom: 56px;
 	}
 
-	/* Testimonials */
 	.testimonials__list {
 		gap: 32px;
 	}
@@ -885,16 +846,13 @@ img {
 		height: 18px;
 	}
 
-	/* Footer */
 	.footer__grid {
 		grid-template-columns: 190fr 200fr 180fr 210fr 250fr 150fr;
 	}
 }
 
-/* --- Планшеты --- */
 @media (max-width: 1080px) {
 
-	/* Header: мобильное меню */
 	.header {
 		margin-top: 28px;
 	}
@@ -934,7 +892,6 @@ img {
 		font-size: 16px;
 	}
 
-	/* Hero */
 	.hero {
 		min-height: 0;
 		background-image: linear-gradient(90deg, rgba(16, 15, 18, 0.88) 0%, rgba(16, 15, 18, 0.62) 55%, rgba(16, 15, 18, 0.25) 100%), url(../img/coffee_background.png);
@@ -975,7 +932,6 @@ img {
 		font-size: clamp(28px, 4.4vw, 38px);
 	}
 
-	/* Testimonials: одна колонка */
 	.testimonials {
 		padding: 56px 0 52px;
 	}
@@ -1001,7 +957,6 @@ img {
 		padding: 26px 24px 24px;
 	}
 
-	/* Footer */
 	.footer {
 		padding: 60px 0 64px;
 	}
@@ -1028,10 +983,8 @@ img {
 	}
 }
 
-/* --- Крупные телефоны --- */
 @media (max-width: 860px) {
 
-	/* Features: сетка 2x2 */
 	.features-icons {
 		flex-wrap: wrap;
 		justify-content: center;
@@ -1040,7 +993,6 @@ img {
 		padding: 36px 20px;
 	}
 
-	/* Newsletter */
 	.newsletter {
 		padding: 60px 20px 56px;
 	}
@@ -1050,9 +1002,7 @@ img {
 	}
 }
 
-/* --- Телефоны --- */
 @media (max-width: 700px) {
-	/* Features: сетка 2x2 */
 	.features-icons {
 		display: grid;
 		grid-template-columns: repeat(2, auto);
@@ -1117,13 +1067,13 @@ img {
 	.newsletter__field {
 		flex: none;
 		width: 100%;
+
 	}
 
 	.newsletter__submit {
 		width: 100%;
 	}
 
-	/* Footer */
 	.footer__grid {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 		gap: 32px 24px;
@@ -1148,7 +1098,6 @@ img {
 	}
 }
 
-/* --- Маленькие телефоны --- */
 @media (max-width: 480px) {
 	.container {
 		padding: 0 16px;
